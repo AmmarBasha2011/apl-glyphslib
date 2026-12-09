@@ -1,20 +1,20 @@
 {
-  "name": "glyphslib",
-  "package": "glyphsLib",
-  "version": "1.0.0",
-  "title": "مكتبة glyphslib — مكتبة glyphsLib للغة APL للغة APL",
-  "description": "مكتبة glyphsLib للغة APL. كلمات عربية للغة APL تلف حزمة glyphsLib.",
-  "entry": "glyphslib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "glyphsLib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "glyphslib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-glyphslib"
+ "name": "glyphslib",
+ "package": "glyphsLib",
+ "version": "1.0.0",
+ "title": "مكتبة glyphslib للغة APL",
+ "description": "مكتبة glyphsLib للغة APL. كلمات عربية للغة APL تلف حزمة glyphsLib.",
+ "entry": "glyphslib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "glyphsLib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "glyphslib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-glyphslib"
 }
