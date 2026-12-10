@@ -3,7 +3,7 @@
  "package": "glyphsLib",
  "version": "1.0.0",
  "title": "مكتبة glyphslib للغة APL",
- "description": "مكتبة glyphsLib للغة APL. كلمات عربية للغة APL تلف حزمة glyphsLib.",
+ "description": "تحويل ملفات Glyphs إلى UFO بأسماء عربية: قراءة القيم والتواريخ وكتابتها.",
  "entry": "glyphslib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
